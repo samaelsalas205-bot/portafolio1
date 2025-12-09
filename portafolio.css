@@ -1,0 +1,186 @@
+/* =======================
+     RESET
+======================= */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Poppins',sans-serif;
+  background:#fafafa;
+  color:#444;
+  transition:.3s;
+}
+
+/* PALETA Y ESTILO */
+:root{
+  --morado:#c7b8ff;
+  --celeste:#a5d8ff;
+  --rosa:#ffb3c6;
+  --verde:#b8f8d4;
+  --accent:#9a5bff;
+  --radius:14px;
+}
+
+/* =======================
+     HEADER
+======================= */
+header{
+  position:sticky;
+  top:0;z-index:1000;
+  background:#ffffffc8;
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid #eee;
+}
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:15px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+nav ul{display:flex;gap:12px;list-style:none}
+nav a{
+  padding:8px 12px;
+  border-radius:999px;
+  transition:.2s;
+}
+nav a:hover{
+  background:var(--accent);
+  color:#fff;
+}
+
+/* Botón modo oscuro */
+.dark-toggle{
+  cursor:pointer;
+  border:none;
+  background:#eee;
+  padding:8px 12px;
+  border-radius:8px;
+}
+
+/* =======================
+     HERO
+======================= */
+.hero{
+  max-width:1100px;
+  margin:30px auto;
+  text-align:center;
+  padding:30px 20px;
+  background:linear-gradient(135deg,var(--celeste),var(--morado));
+  color:#fff;
+  border-radius:var(--radius);
+}
+.hero-img{
+  width:180px;
+  margin:auto;
+  border-radius:50%;
+  margin-bottom:15px;
+}
+.btn-primary{
+  display:inline-block;
+  margin-top:15px;
+  padding:12px 20px;
+  background:var(--accent);
+  color:#fff;
+  border-radius:999px;
+  font-weight:600;
+}
+
+/* =======================
+     SECCIONES
+======================= */
+section{
+  max-width:1100px;
+  margin:50px auto;
+  padding:10px 20px;
+}
+h2{
+  color:var(--accent);
+  text-align:center;
+  margin-bottom:20px;
+}
+.lead{
+  text-align:center;
+  max-width:800px;
+  margin:0 auto 20px;
+}
+
+/* =======================
+     GRID
+======================= */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(240px,1fr));
+  gap:18px;
+}
+.card{
+  background:#fff;
+  padding:18px;
+  border-radius:var(--radius);
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+  transition:.3s;
+}
+.card:hover{
+  transform:translateY(-6px);
+}
+
+/* =======================
+    HABILIDADES
+======================= */
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:10px;
+}
+.skill{
+  padding:8px 14px;
+  border-radius:999px;
+  background:var(--morado);
+  color:#fff;
+  font-weight:600;
+}
+
+/* =======================
+     CONTACTO
+======================= */
+form{
+  max-width:550px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+input,textarea{
+  padding:12px;
+  border-radius:10px;
+  border:1px solid #ccc;
+}
+#respuesta{margin-top:6px;font-weight:600}
+
+/* =======================
+     FOOTER
+======================= */
+footer{
+  text-align:center;
+  padding:20px;
+  background:var(--accent);
+  color:#fff;
+  border-radius:var(--radius);
+  max-width:1100px;
+  margin:40px auto;
+}
+.socials a{color:#fff;font-size:1.3rem;margin:0 6px}
+
+/* =======================
+     MODO OSCURO
+======================= */
+body.dark{
+  background:#121212;
+  color:#ddd;
+}
+body.dark header{background:#1a1a1a}
+body.dark .card{background:#1d1d1d;color:#fff}
+body.dark footer{background:#5e3bff}
+body.dark input,
+body.dark textarea{background:#222;color:#ddd;border:1px solid #444}
